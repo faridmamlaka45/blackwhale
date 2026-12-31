@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+  <path class="wl-body" d="M12 38c0-11 10-19 22-19 10 0 16 5 16 11 0 6-6 10-16 10H12z" fill="currentColor"/>
+  <path class="wl-tail" d="M50 30l12-9-4 9 4 9-12-9z" fill="currentColor"/>
+  <path class="wl-fin" d="M28 40l4-7 4 7z" fill="currentColor"/>
+  <circle class="wl-eye" cx="43" cy="26" r="1.7" fill="#04070d"/>
+</svg>
